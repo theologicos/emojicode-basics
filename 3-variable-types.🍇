@@ -1,0 +1,62 @@
+🏁 🍇
+    💭 Numbers
+
+    💭 Integer, represented by 🔢
+    7 ➡️ days_in_a_week
+
+    💭 Real number, represented by 💯
+    6.14 ➡️ pi
+
+
+    💭 Booleans, represented by 👌
+
+    👍 ➡️ is_active
+    👎 ➡️ is_working
+    ↪️ is_active 🍇
+
+        😀 🔤User is active.🔤 ❗
+    🍉
+    🙅 🍇
+        😀 🔤User is inactive.🔤 ❗
+    🍉
+
+    ↪️ is_working 🍇
+        😀 🔤User is working.🔤 ❗
+    🍉
+    🙅 🍇
+        😀 🔤User is not working.🔤 ❗
+    🍉
+
+
+    💭 Strings
+
+    🔤Theo B. Weidmann🔤 ➡️ name_of_creator
+
+    😀 🔤Creator of Emojicode: 🧲 name_of_creator 🧲🔤 ❗
+
+    💭 Lists
+
+
+    🍿 2 4 6 8 10 🍆 ➡️ even_numbers
+
+    🍿 🔤China🔤 🔤Canada🔤 🔤Philippines🔤 🍆 ➡️ countries
+
+    😀 🐽countries 0❗ ❗
+    😀 🐽countries 1❗ ❗
+
+    🐽countries 2❗ ➡️ ph
+    😀 🔤I love the 🧲 ph 🧲!🔤 ❗
+
+
+    💭 Dictionaries / Hashmaps / Key-value pairs
+
+    🍿
+        🔤ph🔤 ➡️ 🔤Philippines🔤
+        🔤ch🔤 ➡️ 🔤China🔤
+        🔤usa🔤 ➡️ 🔤United States of America🔤
+    🍆 ➡️ country_codes
+
+    ↪️ 🐽country_codes 🔤ch🔤❗️ ➡️ selected_country 🍇
+        😀 🔤Hello 🧲 selected_country 🧲!🔤 ❗️
+    🍉
+🍉

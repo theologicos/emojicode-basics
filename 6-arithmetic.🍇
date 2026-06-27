@@ -1,0 +1,27 @@
+🏁 🍇
+    💭 All variables are immutable (constant) by default
+
+    10 ➡️ x
+    3 ➡️ y
+    7 ➡️ z
+
+    💭 Declaring Mutable Variables
+
+    1000 ➡️ 🖍️🆕 pesos
+
+    💭 Arithmetic Operations
+
+    😀 🔤Pesos: 🧲 pesos🧲 PHP🔤❗️
+
+    pesos ⬅️➕ 23
+    😀 🔤Pesos: 🧲 pesos🧲 PHP🔤❗️
+    
+    pesos ⬅️➖ 53
+    😀 🔤Pesos: 🧲 pesos🧲 PHP🔤❗️
+
+    pesos ⬅️✖️ 3
+    😀 🔤Pesos: 🧲 pesos🧲 PHP🔤❗️
+
+    pesos ⬅️➗ 6
+    😀 🔤Pesos: 🧲 pesos🧲 PHP🔤❗️
+🍉

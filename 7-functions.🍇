@@ -1,0 +1,30 @@
+🏁 🍇
+    🍇 name 🔡
+        😀 🔤Hello 🧲 name 🧲!🔤 ❗️
+    🍉 ➡️ greet
+
+    ⁉️ greet 🔤John🔤 ❗️
+    ⁉️ greet 🔤Michael🔤 ❗️
+    ⁉️ greet 🔤Alex🔤 ❗️
+
+
+    🍇 name 🔡 age 🔢
+        😀 🔤🧲 name 🧲 is 🧲 age 🧲 years old!🔤 ❗️
+    🍉 ➡️ greet_with_age
+
+    ⁉️ greet_with_age 🔤Chris🔤 32 ❗️
+
+
+    🍇 x 🔢 y 🔢 ➡️ 🔢
+        ↩️ x ➕ y
+    🍉 ➡️ add
+
+    5 ➡️ x
+    13 ➡️ y
+
+    ⁉️ add x y ❗️ ➡️ result
+    
+    😀 🔤🧲 x 🧲 plus 🧲 y 🧲 is equals to 🧲 result 🧲.🔤❗️
+
+
+🍉

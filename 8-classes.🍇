@@ -1,0 +1,33 @@
+🐇 🧑‍🎓 🍇
+    🖍️🆕 name 🔡
+    🖍️🆕 id_number 🔢
+    🖍️🆕 course 🔡
+    
+    ❗️ 📄 🍇
+        😀 🔤Name: 🧲 name 🧲🔤 ❗️
+        😀 🔤ID: 🧲 id_number 🧲🔤 ❗️
+        😀 🔤Course: 🧲 course 🧲🔤 ❗️
+    🍉
+
+    🆕 a_name 🔡 an_id_number 🔢 a_course 🔡 🍇
+        a_name ➡️🖍️ name
+        an_id_number ➡️🖍️ id_number
+        a_course ➡️🖍️ course
+    🍉
+🍉
+
+🐇 👨‍⚕️ 🧑‍🎓 🍇
+    🆕 🍼 name 🔡 🍼 id_number 🔢 🍇
+        ⤴️🆕 name id_number 🔤Nursing🔤 ❗
+    🍉
+🍉
+
+🏁 🍇
+    🆕🧑‍🎓 🔤Johnny B. Goode🔤 202403423 🔤Computer Science🔤 ❗ ➡️ johnny_student
+    📄 johnny_student ❗
+
+    😀 🔤🔤 ❗
+
+    🆕👨‍⚕️ 🔤Fred Rowling🔤 201901239❗ ➡️ fred_nurse    
+    📄 fred_nurse ❗
+🍉

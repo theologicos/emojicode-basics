@@ -1,0 +1,70 @@
+🏁 🍇
+    🍇 quiz_score 💯 midterm_score 💯 final_exam_score 💯 ➡️ 💯
+        🔤The scores are invalid. Please try again.🔤 ➡️ invalid_text
+        
+        ↪️ quiz_score ◀️ 0 👐 quiz_score ▶️ 100 🍇
+            😀 invalid_text ❗
+            ↩️ -1
+        🍉
+
+        ↪️ midterm_score ◀️ 0 👐 midterm_score ▶️ 100 🍇
+            😀 invalid_text ❗
+            ↩️ -1
+        🍉
+
+        ↪️ final_exam_score ◀️ 0 👐 final_exam_score ▶️ 100 🍇
+            😀 invalid_text ❗
+            ↩️ -1
+        🍉
+        
+        ↩️ 🤜 quiz_score ➕ midterm_score ➕ final_exam_score 🤛 ➗ 3
+    🍉 ➡️ calculate_grade
+
+    🍇 final_grade 💯 ➡️ 👌
+        ↪️ final_grade ◀️ 75 🍇
+            ↩️ 👎
+        🍉
+        🙅 🍇
+            ↩️ 👍
+        🍉
+    🍉 ➡️ is_passing
+
+    😀 🔤Enter student name:🔤 ❗
+    🆕🔡▶️👂🏼❗️ ➡️ student_name
+
+    😀 🔤Enter quiz score out of 100:🔤 ❗
+    🆕🔡▶️👂🏼❗️ ➡️ quiz_score
+
+    😀 🔤Enter midterm exam score out of 100:🔤 ❗
+    🆕🔡▶️👂🏼❗️ ➡️ midterm_score
+
+    😀 🔤Enter final exam score out of 100:🔤 ❗
+    🆕🔡▶️👂🏼❗️ ➡️ final_exam_score
+
+    💭 Since the inputted scores are strings, we must convert them into real numbers 💯
+
+    💯 quiz_score ❗️ ➡️ float_quiz_score
+    💯 midterm_score ❗️ ➡️ float_midterm_score
+    💯 final_exam_score ❗️ ➡️ float_final_exam_score
+
+    💭 The above conversion only converts them into optional real numbers 🍬💯 since they can fail
+    💭 We unwrap them into actual real numbers 💯 using 🍺
+
+    🍺 float_quiz_score ➡️ real_quiz_score
+    🍺 float_midterm_score ➡️ real_midterm_score
+    🍺 float_final_exam_score ➡️ real_final_exam_score
+
+    ⁉️ calculate_grade real_quiz_score real_midterm_score real_final_exam_score ❗ ➡️ final_grade
+    
+    ⁉️ is_passing final_grade ❗ ➡️ passed
+
+    😀 🔤Student Name: 🧲 student_name 🧲🔤 ❗
+    😀 🔤Final Grade: 🧲 final_grade 🧲🔤 ❗
+
+    ↪️ passed 🍇
+        😀 🔤Status: PASSED🔤 ❗
+    🍉
+    🙅 🍇
+        😀 🔤Status: FAILED🔤 ❗
+    🍉
+🍉
